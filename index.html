@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Inscrição</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="layout">
+        <section class="painel-form">
+            <h2>Formulário de Inscrição</h2>
+            <p>Preencha os dados abaixo para fazer a inscrição.</p>
+
+            <form action="#" method="post">
+                <legend>Informações do Participante</legend>
+
+                <label for="idnome">Nome:</label>
+                <input type="text" id="idnome" name="nome" required>
+
+                <label for="iddata">Data de Nascimento:</label>
+                <input type="date" id="iddata" name="data" required>
+
+                <label for="idgeneros">Gênero:</label>
+                <select id="idgeneros" name="generos" required>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="outro">Outro</option>
+                </select>
+
+                <label for="idemail">E-mail:</label>
+                <input type="email" id="idemail" name="email" required>
+
+                <label for="idnumero">Número:</label>
+                <input type="tel" id="idnumero" name="numero" required>
+
+                <div class="termos">
+                    <input type="checkbox" id="idcheckbox" name="confirmar" value="confirmar" required>
+                    <label for="idcheckbox">
+                        Declaro que li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>.
+                    </label>
+                </div>
+
+                <div class="botoes">
+                    <button type="button" class="cancelar">Cancelar</button>
+                    <button type="button" class="confirmar">Confirmar</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="painel-azul" aria-hidden="true"></aside>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
