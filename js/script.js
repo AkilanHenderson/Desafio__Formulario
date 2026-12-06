@@ -19,9 +19,9 @@ const erroEmail = document.querySelector("#erroEmail");
 const erroTelefone = document.querySelector("#erroTelefone");
 
 
-/* ==========================================
-    FUNÇÃO VALIDAR A DATA DE NASCIMENTO
-========================================== */
+/* =====================================
+    FUNÇÃO VALIDAR A DATA
+========================================*/
 
 function validarData(valor) {
 
@@ -114,7 +114,7 @@ function validarCPF(valor) {
 
 
 /* ==========================================
-    FUNÇÃO PARA VALIDAR O E-MAIL
+    FUNÇÃO VALIDAR O E-MAIL
 ========================================== */
 
 function validarEmail(valor) {
@@ -126,7 +126,7 @@ function validarEmail(valor) {
 
 
 /* ==========================================
-     FUNÇÃO PARA VALIDAR O TELEFONE
+     FUNÇÃO VALIDAR O TELEFONE
 ========================================== */
 
 function validarTelefone(valor) {
