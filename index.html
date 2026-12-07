@@ -12,9 +12,6 @@
             <h2>Formulário de Inscrição</h2>
             <p>Preencha os dados abaixo para fazer a inscrição.</p>
 
-            <!-- substituido:
-            <form action="#" method="post"> 
-                -->
 
             <form id="cadastroForm" action="#" method="post" novalidate>
 
@@ -27,13 +24,7 @@
 
                 <label for="iddata">Data de Nascimento:</label>
                 <input type="date" id="iddata" name="data" required>
-                <small id="erroData" class="erro"></small>
-
-                <!-- Parte do CPF-->
-                <label for="idcpf">CPF:</label>
-                <input type="text" id="idcpf" name="cpf"
-                        placeholder="000.000.000-00" required>
-                <small id="erroCpf" class="erro"></small>
+                <small class="mensagem-erro" id="erroData" aria-live="polite"></small>
 
                 <label for="idgeneros">Gênero:</label>
                 <select id="idgeneros" name="generos" required>
@@ -42,13 +33,17 @@
                     <option value="outro">Outro</option>
                 </select>
 
+                <label for="idcpf">CPF:</label>
+                <input type="text" id="idcpf" name="cpf" placeholder="000.000.000-00" inputmode="numeric" autocomplete="off" required>
+                <small class="mensagem-erro" id="erroCpf" aria-live="polite"></small>
+
                 <label for="idemail">E-mail:</label>
-                <input type="email" id="idemail" name="email" required>
-                <small id="erroEmail" class="erro"></small>
+                <input type="email" id="idemail" name="email" placeholder="nome@exemplo.com" required>
+                <small class="mensagem-erro" id="erroEmail" aria-live="polite"></small>
 
                 <label for="idnumero">Número:</label>
-                <input type="tel" id="idnumero" name="numero" required>
-                <small id="erroTelefone" class="erro"></small>
+                <input type="tel" id="idnumero" name="numero" placeholder="(11) 99999-9999" autocomplete="tel" required>
+                <small class="mensagem-erro" id="erroTelefone"></small>
 
                 <div class="termos">
                     <input type="checkbox" id="idcheckbox" name="confirmar" value="confirmar" required>
@@ -59,7 +54,6 @@
 
                 <div class="botoes">
                     <button type="button" class="cancelar">Cancelar</button>
-                    <!-- <button type="button" class="confirmar">Confirmar</button> -->
                     <button type="submit" class="confirmar">Confirmar</button>
                 </div>
 

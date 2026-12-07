@@ -153,6 +153,7 @@ function mostrarErro(campo, mensagem, elementoErro) {
     elementoErro.textContent = mensagem;
 
     campo.classList.add("campo-invalido");
+    campo.setAttribute("aria-invalid", "true");
 }
 
 
@@ -165,6 +166,7 @@ function limparErro(campo, elementoErro) {
     elementoErro.textContent = "";
 
     campo.classList.remove("campo-invalido");
+    campo.removeAttribute("aria-invalid");
 }
 
 
